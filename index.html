@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formando campeones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Formando campeones</h1>
+  </header>
+
+  <nav>
+    <a href="#inicio" onclick="mostrarSeccion('inicio')">Inicio</a>
+    <a href="#clubs" onclick="mostrarSeccion('clubs')">Clubs</a>
+    <a href="#jugadores" onclick="mostrarSeccion('jugadores')">Jugadores</a>
+    <a href="#costos" onclick="mostrarSeccion('costos')">Costos</a>
+    <a href="#galeria" onclick="mostrarSeccion('galeria')">Galería</a>
+    <a href="#contacto" onclick="mostrarSeccion('contacto')">Contacto</a>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio" class="active">
+    <h2>Bienvenido</h2>
+    <h3>Visión</h3>
+    <p>Ser la mejor plataforma digital en la gestión y
+organización de datos de clubes de fútbol,
+facilitando el acceso a información confiable,
+actualizada y útil, Nos vemos conocidos a un gran
+nivel colaborando con equipos de talla mundial.</p>
+    <h3>Misión</h3>
+    <p>Tener la confianza de los grandes equipos
+al llevar la información de cada uno de sus
+jugadores y cuerpo técnico, ayudando
+con la información que muchas veces es
+difícil de llevar.</p>
+  </section>
+
+  <!-- CLUBS -->
+  <section id="clubs">
+    <h2>Club: FC Barcelona</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="Escudo FC Barcelona" width="150">
+    <p>El Fútbol Club Barcelona es uno de los equipos más importantes del mundo, conocido por su estilo de juego y su gran historia.</p>
+  </section>
+
+  <!-- JUGADORES -->
+  <section id="jugadores">
+    <h2>Jugadores - FC Barcelona</h2>
+    <table>
+      <tr>
+        <th>Jugador</th>
+        <th>Posición</th>
+        <th>Partidos</th>
+        <th>Goles</th>
+        <th>Asistencias</th>
+      </tr>
+      <tr>
+        <td>Robert Lewandowski</td><td>Delantero</td><td>40</td><td>30</td><td>7</td>
+      </tr>
+      <tr>
+        <td>Pedri</td><td>Centrocampista</td><td>35</td><td>8</td><td>10</td>
+      </tr>
+      <tr>
+        <td>Frenkie de Jong</td><td>Centrocampista</td><td>37</td><td>5</td><td>12</td>
+      </tr>
+      <tr>
+        <td>Ter Stegen</td><td>Portero</td><td>38</td><td>-</td><td>-</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- COSTOS -->
+  <section id="costos">
+    <h2>Costos</h2>
+    <table>
+      <tr><th>Concepto</th><th>Costo</th></tr>
+      <tr><td>Inscripción</td><td>$150.000</td></tr>
+      <tr><td>Mantenimiento</td><td>$75.000</td></tr>
+    </table>
+    <div class="pagos">
+      <button onclick="pagar('PayPal')">Pagar con PayPal</button>
+      <button onclick="pagar('MercadoPago')">Pagar con MercadoPago</button>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="carrusel">
+      <button onclick="anteriorImagen()">⏮</button>
+      <img id="imagen-galeria" src="https://www.fcbarcelona.com/fcbarcelona/photo/2025/05/08/68343cd5-4da4-4a8a-b36b-f915ade5c5ec/muntatge.jpg"  alt="Galería FC Barcelona">
+      <button onclick="siguienteImagen()">⏭</button>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required><br>
+      <input type="email" placeholder="Correo" required><br>
+      <textarea placeholder="Mensaje"></textarea><br>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Base de Datos Clubes de Fútbol</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
